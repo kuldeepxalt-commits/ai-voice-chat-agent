@@ -1,0 +1,333 @@
+INFO:     Will watch for changes in these directories: ['/Users/vigneshwaran/Desktop/ai chatbot and voice agent/serenova_backend']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [21700] using WatchFiles
+/Users/vigneshwaran/Desktop/ai chatbot and voice agent/serenova_backend/ai_chat_engine.py:10: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+INFO:     Started server process [21778]
+INFO:     Waiting for application startup.
+17:37:27 │ serenova             │ INFO    │ 🧘 Serenova AI starting up...
+2026-03-14 17:37:27,761 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+17:37:27 │ sqlalchemy.engine.Engine │ INFO    │ BEGIN (implicit)
+2026-03-14 17:37:27,761 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("users")
+17:37:27 │ sqlalchemy.engine.Engine │ INFO    │ PRAGMA main.table_info("users")
+2026-03-14 17:37:27,761 INFO sqlalchemy.engine.Engine [raw sql] ()
+17:37:27 │ sqlalchemy.engine.Engine │ INFO    │ [raw sql] ()
+2026-03-14 17:37:27,761 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("conversations")
+17:37:27 │ sqlalchemy.engine.Engine │ INFO    │ PRAGMA main.table_info("conversations")
+2026-03-14 17:37:27,761 INFO sqlalchemy.engine.Engine [raw sql] ()
+17:37:27 │ sqlalchemy.engine.Engine │ INFO    │ [raw sql] ()
+2026-03-14 17:37:27,762 INFO sqlalchemy.engine.Engine COMMIT
+17:37:27 │ sqlalchemy.engine.Engine │ INFO    │ COMMIT
+17:37:27 │ serenova             │ INFO    │ ✅ Database initialized
+17:37:27 │ serenova             │ INFO    │ 🌸 Serenova AI is ready — bringing calm to the world
+INFO:     Application startup complete.
+INFO:     127.0.0.1:54720 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54722 - "WebSocket /voice" [accepted]
+17:38:41 │ serenova             │ INFO    │ 🎙️ Voice WebSocket connected: voice=female_default
+INFO:     connection open
+17:38:45 │ speech_to_text       │ INFO    │ Loading Whisper model: base
+17:38:45 │ speech_to_text       │ INFO    │ Whisper model loaded successfully
+17:38:46 │ speech_to_text       │ INFO    │ Transcribed: ''
+17:39:02 │ speech_to_text       │ INFO    │ Transcribed: 'Hello.'
+17:39:02 │ voice_agent          │ ERROR   │ Pipeline error: name 'generate_response_stream' is not defined
+17:39:04 │ speech_to_text       │ INFO    │ Transcribed: ''
+17:39:06 │ speech_to_text       │ INFO    │ Transcribed: 'You'
+17:39:06 │ voice_agent          │ ERROR   │ Pipeline error: name 'generate_response_stream' is not defined
+17:39:10 │ speech_to_text       │ INFO    │ Transcribed: 'Hello.'
+17:39:10 │ voice_agent          │ ERROR   │ Pipeline error: name 'generate_response_stream' is not defined
+17:39:15 │ speech_to_text       │ INFO    │ Transcribed: ''
+INFO:     127.0.0.1:54729 - "GET / HTTP/1.1" 200 OK
+17:39:17 │ voice_agent          │ ERROR   │ WebSocket Error: (1001, '')
+INFO:     connection closed
+WARNING:  WatchFiles detected changes in 'voice_agent.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+17:40:12 │ serenova             │ INFO    │ 🌙 Serenova AI shutting down gracefully...
+INFO:     Application shutdown complete.
+INFO:     Finished server process [21778]
+/Users/vigneshwaran/Desktop/ai chatbot and voice agent/serenova_backend/ai_chat_engine.py:10: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+INFO:     Started server process [21916]
+INFO:     Waiting for application startup.
+17:40:12 │ serenova             │ INFO    │ 🧘 Serenova AI starting up...
+2026-03-14 17:40:12,811 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+17:40:12 │ sqlalchemy.engine.Engine │ INFO    │ BEGIN (implicit)
+2026-03-14 17:40:12,811 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("users")
+17:40:12 │ sqlalchemy.engine.Engine │ INFO    │ PRAGMA main.table_info("users")
+2026-03-14 17:40:12,811 INFO sqlalchemy.engine.Engine [raw sql] ()
+17:40:12 │ sqlalchemy.engine.Engine │ INFO    │ [raw sql] ()
+2026-03-14 17:40:12,811 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("conversations")
+17:40:12 │ sqlalchemy.engine.Engine │ INFO    │ PRAGMA main.table_info("conversations")
+2026-03-14 17:40:12,811 INFO sqlalchemy.engine.Engine [raw sql] ()
+17:40:12 │ sqlalchemy.engine.Engine │ INFO    │ [raw sql] ()
+2026-03-14 17:40:12,811 INFO sqlalchemy.engine.Engine COMMIT
+17:40:12 │ sqlalchemy.engine.Engine │ INFO    │ COMMIT
+17:40:12 │ serenova             │ INFO    │ ✅ Database initialized
+17:40:12 │ serenova             │ INFO    │ 🌸 Serenova AI is ready — bringing calm to the world
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'ai_chat_engine.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+17:44:17 │ serenova             │ INFO    │ 🌙 Serenova AI shutting down gracefully...
+INFO:     Application shutdown complete.
+INFO:     Finished server process [21916]
+/Users/vigneshwaran/Desktop/ai chatbot and voice agent/serenova_backend/ai_chat_engine.py:10: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+INFO:     Started server process [22127]
+INFO:     Waiting for application startup.
+17:44:18 │ serenova             │ INFO    │ 🧘 Serenova AI starting up...
+2026-03-14 17:44:18,258 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+17:44:18 │ sqlalchemy.engine.Engine │ INFO    │ BEGIN (implicit)
+2026-03-14 17:44:18,258 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("users")
+17:44:18 │ sqlalchemy.engine.Engine │ INFO    │ PRAGMA main.table_info("users")
+2026-03-14 17:44:18,258 INFO sqlalchemy.engine.Engine [raw sql] ()
+17:44:18 │ sqlalchemy.engine.Engine │ INFO    │ [raw sql] ()
+2026-03-14 17:44:18,259 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("conversations")
+17:44:18 │ sqlalchemy.engine.Engine │ INFO    │ PRAGMA main.table_info("conversations")
+2026-03-14 17:44:18,259 INFO sqlalchemy.engine.Engine [raw sql] ()
+17:44:18 │ sqlalchemy.engine.Engine │ INFO    │ [raw sql] ()
+2026-03-14 17:44:18,259 INFO sqlalchemy.engine.Engine COMMIT
+17:44:18 │ sqlalchemy.engine.Engine │ INFO    │ COMMIT
+17:44:18 │ serenova             │ INFO    │ ✅ Database initialized
+17:44:18 │ serenova             │ INFO    │ 🌸 Serenova AI is ready — bringing calm to the world
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'text_to_speech.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+17:44:26 │ serenova             │ INFO    │ 🌙 Serenova AI shutting down gracefully...
+INFO:     Application shutdown complete.
+INFO:     Finished server process [22127]
+/Users/vigneshwaran/Desktop/ai chatbot and voice agent/serenova_backend/ai_chat_engine.py:10: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+INFO:     Started server process [22130]
+INFO:     Waiting for application startup.
+17:44:26 │ serenova             │ INFO    │ 🧘 Serenova AI starting up...
+2026-03-14 17:44:26,822 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+17:44:26 │ sqlalchemy.engine.Engine │ INFO    │ BEGIN (implicit)
+2026-03-14 17:44:26,822 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("users")
+17:44:26 │ sqlalchemy.engine.Engine │ INFO    │ PRAGMA main.table_info("users")
+2026-03-14 17:44:26,822 INFO sqlalchemy.engine.Engine [raw sql] ()
+17:44:26 │ sqlalchemy.engine.Engine │ INFO    │ [raw sql] ()
+2026-03-14 17:44:26,822 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("conversations")
+17:44:26 │ sqlalchemy.engine.Engine │ INFO    │ PRAGMA main.table_info("conversations")
+2026-03-14 17:44:26,822 INFO sqlalchemy.engine.Engine [raw sql] ()
+17:44:26 │ sqlalchemy.engine.Engine │ INFO    │ [raw sql] ()
+2026-03-14 17:44:26,822 INFO sqlalchemy.engine.Engine COMMIT
+17:44:26 │ sqlalchemy.engine.Engine │ INFO    │ COMMIT
+17:44:26 │ serenova             │ INFO    │ ✅ Database initialized
+17:44:26 │ serenova             │ INFO    │ 🌸 Serenova AI is ready — bringing calm to the world
+INFO:     Application startup complete.
+INFO:     127.0.0.1:55075 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55080 - "WebSocket /voice" [accepted]
+17:57:49 │ serenova             │ INFO    │ 🎙️ Voice WebSocket connected: voice=female_default
+INFO:     connection open
+17:57:51 │ speech_to_text       │ INFO    │ Loading Whisper model: base
+17:57:52 │ speech_to_text       │ INFO    │ Whisper model loaded successfully
+17:57:52 │ speech_to_text       │ INFO    │ Transcribed: ''
+17:57:58 │ speech_to_text       │ INFO    │ Transcribed: 'It's called, it's called, it's called, it's called a brother.'
+17:57:59 │ voice_agent          │ ERROR   │ Pipeline error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 59.847550596s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 59
+}
+]
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1773491288.535405  194409 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+17:58:11 │ speech_to_text       │ INFO    │ Transcribed: ''
+I0000 00:00:1773491301.548983  194409 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+17:58:22 │ speech_to_text       │ INFO    │ Transcribed: 'There's your honor and support, and I'm here to pray for your praise. I'm here t...' 
+17:58:22 │ voice_agent          │ ERROR   │ Pipeline error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+Please retry in 37.180312429s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 37
+}
+]
+I0000 00:00:1773491303.230149  194409 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+17:58:23 │ speech_to_text       │ INFO    │ Transcribed: ''
+INFO:     127.0.0.1:55120 - "GET / HTTP/1.1" 200 OK
+17:58:26 │ voice_agent          │ ERROR   │ WebSocket Error: (1001, '')
+INFO:     connection closed
+INFO:     127.0.0.1:55122 - "WebSocket /voice" [accepted]
+17:58:28 │ serenova             │ INFO    │ 🎙️ Voice WebSocket connected: voice=female_default
+INFO:     connection open
+INFO:     127.0.0.1:55120 - "GET / HTTP/1.1" 200 OK
+17:58:28 │ voice_agent          │ ERROR   │ WebSocket Error: (1001, '')
+INFO:     connection closed
+WARNING:  WatchFiles detected changes in 'ai_chat_engine.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+18:00:11 │ serenova             │ INFO    │ 🌙 Serenova AI shutting down gracefully...
+INFO:     Application shutdown complete.
+INFO:     Finished server process [22130]
+/Users/vigneshwaran/Desktop/ai chatbot and voice agent/serenova_backend/ai_chat_engine.py:10: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+INFO:     Started server process [22226]
+INFO:     Waiting for application startup.
+18:00:12 │ serenova             │ INFO    │ 🧘 Serenova AI starting up...
+2026-03-14 18:00:12,020 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+18:00:12 │ sqlalchemy.engine.Engine │ INFO    │ BEGIN (implicit)
+2026-03-14 18:00:12,020 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("users")
+18:00:12 │ sqlalchemy.engine.Engine │ INFO    │ PRAGMA main.table_info("users")
+2026-03-14 18:00:12,020 INFO sqlalchemy.engine.Engine [raw sql] ()
+18:00:12 │ sqlalchemy.engine.Engine │ INFO    │ [raw sql] ()
+2026-03-14 18:00:12,020 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("conversations")
+18:00:12 │ sqlalchemy.engine.Engine │ INFO    │ PRAGMA main.table_info("conversations")
+2026-03-14 18:00:12,020 INFO sqlalchemy.engine.Engine [raw sql] ()
+18:00:12 │ sqlalchemy.engine.Engine │ INFO    │ [raw sql] ()
+2026-03-14 18:00:12,020 INFO sqlalchemy.engine.Engine COMMIT
+18:00:12 │ sqlalchemy.engine.Engine │ INFO    │ COMMIT
+18:00:12 │ serenova             │ INFO    │ ✅ Database initialized
+18:00:12 │ serenova             │ INFO    │ 🌸 Serenova AI is ready — bringing calm to the world
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'ai_chat_engine.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+18:00:26 │ serenova             │ INFO    │ 🌙 Serenova AI shutting down gracefully...
+INFO:     Application shutdown complete.
+INFO:     Finished server process [22226]
+/Users/vigneshwaran/Desktop/ai chatbot and voice agent/serenova_backend/ai_chat_engine.py:10: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+INFO:     Started server process [22232]
+INFO:     Waiting for application startup.
+18:00:27 │ serenova             │ INFO    │ 🧘 Serenova AI starting up...
+2026-03-14 18:00:27,052 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+18:00:27 │ sqlalchemy.engine.Engine │ INFO    │ BEGIN (implicit)
+2026-03-14 18:00:27,052 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("users")
+18:00:27 │ sqlalchemy.engine.Engine │ INFO    │ PRAGMA main.table_info("users")
+2026-03-14 18:00:27,052 INFO sqlalchemy.engine.Engine [raw sql] ()
+18:00:27 │ sqlalchemy.engine.Engine │ INFO    │ [raw sql] ()
+2026-03-14 18:00:27,053 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("conversations")
+18:00:27 │ sqlalchemy.engine.Engine │ INFO    │ PRAGMA main.table_info("conversations")
+2026-03-14 18:00:27,053 INFO sqlalchemy.engine.Engine [raw sql] ()
+18:00:27 │ sqlalchemy.engine.Engine │ INFO    │ [raw sql] ()
+2026-03-14 18:00:27,053 INFO sqlalchemy.engine.Engine COMMIT
+18:00:27 │ sqlalchemy.engine.Engine │ INFO    │ COMMIT
+18:00:27 │ serenova             │ INFO    │ ✅ Database initialized
+18:00:27 │ serenova             │ INFO    │ 🌸 Serenova AI is ready — bringing calm to the world
+INFO:     Application startup complete.
